@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rm -rf \"/c/Users/User/Documents/Content Creation Resources/Politics Channel/Global/Motion Graphic Seeding/out\")",
+      "Bash(mkdir -p out/previz)",
+      "Bash(npx remotion *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\User\\Documents\\Content Creation Resources\\Politics Channel\\Global\\Motion Graphic Seeding\\out"
+    ]
+  }
+}
